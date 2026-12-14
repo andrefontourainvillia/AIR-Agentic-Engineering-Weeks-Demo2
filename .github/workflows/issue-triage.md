@@ -6,6 +6,7 @@ on:
 permissions:
   contents: read
   actions: read
+  copilot-requests: write
 
 safe-outputs:
   add-comment:

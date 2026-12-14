@@ -3,11 +3,13 @@ on:
   command:
     name: plan
 
+permissions:
+  copilot-requests: write
+  
 safe-outputs:
   create-issue:
     title-prefix: "[task] "
     max: 6
-  copilot-requests: write
 ---
 
 # Planning Assistant

@@ -171,9 +171,9 @@
           <div>
             <div class="location">
               <svg width="17" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-              <span id="city-name">São Paulo</span>
+              <span id="city-name">Belo Horizonte</span>
             </div>
-            <p class="location-meta" id="city-meta">São Paulo, Brasil</p>
+            <p class="location-meta" id="city-meta">Minas Gerais, Brasil</p>
           </div>
           <span class="today-label">AGORA</span>
         </div>
@@ -231,15 +231,16 @@
     "use strict";
     const $ = (id) => document.getElementById(id);
     const SAO_PAULO = { name: "São Paulo", admin1: "São Paulo", country: "Brasil", latitude: -23.5505, longitude: -46.6333 };
+    const BELO_HORIZONTE = { name: "Belo Horizonte", admin1: "Minas Gerais", country: "Brasil", latitude: -19.9167, longitude: -43.9345 };
     const OFFLINE_CITIES = [
       SAO_PAULO,
       { name: "Rio de Janeiro", admin1: "Rio de Janeiro", country: "Brasil", latitude: -22.9068, longitude: -43.1729 },
       { name: "Curitiba", admin1: "Paraná", country: "Brasil", latitude: -25.4284, longitude: -49.2733 },
       { name: "Lisboa", admin1: "Lisboa", country: "Portugal", latitude: 38.7223, longitude: -9.1393 },
       { name: "Brasília", admin1: "Distrito Federal", country: "Brasil", latitude: -15.7939, longitude: -47.8828 },
-      { name: "Belo Horizonte", admin1: "Minas Gerais", country: "Brasil", latitude: -19.9167, longitude: -43.9345 }
+      BELO_HORIZONTE
     ];
-    let selectedCity = SAO_PAULO;
+    let selectedCity = BELO_HORIZONTE;
     let weatherRequest = 0;
     let searchRequest = 0;
     let results = [];
@@ -493,7 +494,7 @@
     });
     $("refresh").addEventListener("click", () => loadWeather(selectedCity));
     $("hero-art").innerHTML = weatherIcon("partly", true);
-    loadWeather(SAO_PAULO);
+    loadWeather(BELO_HORIZONTE);
   </script>
 </body>
 </html>
